@@ -1,6 +1,6 @@
 # 📚 All Publications
 
-*Lista completa atualizada automaticamente em: 01/10/2026*
+*Lista completa atualizada automaticamente em: 01/11/2026*
 
 ### Assessment of Closure-Related Operations in a Tailings’ Dam Through Numerical Modeling
 **Autores:** Nilo César Consoli, João Vítor de Azambuja Carvalho, Thatyane Martins Gonçalves, Frank Pereira, Alexia Cindy Wagner | **Ano:** 2026
@@ -38,12 +38,6 @@
 
 ---
 
-### How particle breakage affects the critical state line of silty-sand iron ore tailings
-**Autores:** Marina Paula Secco, João Vítor de Azambuja Carvalho, Alexia Cindy Wagner, João Pedro Camelo Guedes, João Paulo de Sousa Silva, Nilo César Consoli | **Ano:** 2025
-[see in the publisher](https://doi.org/10.1007/s11440-025-02901-7)
-
----
-
 ### Effects of fines content, molding water content, and density on behavior of compacted filtered iron ore tailings
 **Autores:** Aziz Tebechrani Neto, Alexia Cindy Wagner, João Vítor de Azambuja Carvalho, Nilo César Consoli | **Ano:** 2025
 [see in the publisher](https://doi.org/10.1007/s11440-025-02616-9)
@@ -62,6 +56,12 @@
 
 ---
 
+### How particle breakage affects the critical state line of silty-sand iron ore tailings
+**Autores:** Marina Paula Secco, João Vítor de Azambuja Carvalho, Alexia Cindy Wagner, João Pedro Camelo Guedes, João Paulo de Sousa Silva, Nilo César Consoli | **Ano:** 2025
+[see in the publisher](https://doi.org/10.1007/s11440-025-02901-7)
+
+---
+
 ### Influence of Moisture and Cement Content on the Undrained Shear Response of Iron Ore Tailings
 **Autores:** Nilo César Consoli, Aziz Tebechrani Neto, Alexia Cindy Wagner, João Vítor de Azambuja Carvalho, Lessandro de Almeida Franco, João Pedro Camelo Guedes, João Paulo de Sousa Silva | **Ano:** 2025
 [see in the publisher](https://doi.org/10.1007/s10706-025-03502-7)
@@ -75,7 +75,7 @@
 ---
 
 ### Integrated Field and Laboratory Framework for Upstream Tailings Dam Closure
-**Autores:** Thatyane Martins Gonçalves, Thatyane Martins Gonçalves, Frank Pereira, Frank Pereira, Gino Omar Calderón Vizcarra, Gino Omar Calderón Vizcarra, Keitiane Fátima Coimbra, Keitiane Fátima Coimbra, Alexia Cindy Wagner, Alexia Cindy Wagner, João Vítor de Azambuja Carvalho, Hugo Carlos Scheuermann Filho, Nilo César Consoli | **Ano:** 2025
+**Autores:** Thatyane Martins Gonçalves, Frank Pereira, Gino Omar Calderón Vizcarra, Keitiane Fátima Coimbra, Alexia Cindy Wagner, João Vítor de Azambuja Carvalho, Hugo Carlos Scheuermann Filho, Nilo César Consoli | **Ano:** 2025
 [see in the publisher](https://doi.org/10.1007/s40098-025-01441-x)
 
 ---
@@ -104,9 +104,21 @@
 
 ---
 
+### One-part alkali-activated GGBFS as a cement for enhancing compacted filtered iron ore tailings disposal by stacking
+**Autores:** Nilo César Consoli, Jessamine Pedroso de Oliveira, Andres Lotero, Hugo Carlos Scheuermann Filho, Victor Ferreira Núñez | **Ano:** 2024
+[see in the publisher](https://doi.org/10.1016/j.trgeo.2024.101306)
+
+---
+
 ### Triaxial testing response of compacted iron ore tailings considering a broad spectrum of confining pressures
 **Autores:** João Paulo de Sousa Silva, Ana Luisa Cezar Rissoli, Pedro Pazzoto Cacciari, António Viana da Fonseca, Hugo Carlos Scheuermann Filho, Alexia Cindy Wagner, João Vítor de Azambuja Carvalho, Lucas Festugato, Nilo César Consoli | **Ano:** 2024
 [see in the publisher](https://doi.org/10.1016/j.sandf.2024.101438)
+
+---
+
+### The Role of Fabric, Stress History, Mineralogy, and Particle Morphology on the Triaxial Behavior of Nontextbook Geomaterials
+**Autores:** João Vítor de Azambuja Carvalho, Alexia Cindy Wagner, Hugo Carlos Scheuermann Filho, Nilo César Consoli | **Ano:** 2024
+[see in the publisher](https://doi.org/10.1061/jggefk.gteng-12319)
 
 ---
 
@@ -171,14 +183,8 @@
 ---
 
 ### Influência da história de tensões no comportamento de rejeitos de mineração
-**Autores:** João Vítor de Azambuja Carvalho, Alexia Cindy Wagner, Hugo Carlos Scheuermann Filho, João Paulo de Sousa Silva, Nilo Cesar Consol | **Ano:** 2024
+**Autores:** João Vítor de Azambuja Carvalho, Alexia Cindy Wagner, Hugo Carlos Scheuermann Filho, João Paulo de Sousa Silva, Nilo César Consoli | **Ano:** 2024
 [see in the publisher](https://doi.org/10.47094/cobramseg2024/468)
-
----
-
-### One-part alkali-activated GGBFS as a cement for enhancing compacted filtered iron ore tailings disposal by stacking
-**Autores:** Nilo César Consoli, Jessamine Pedroso de Oliveira, Andres Lotero, Hugo Carlos Scheuermann Filho, Victor Ferreira Núñez | **Ano:** 2024
-[see in the publisher](https://doi.org/10.1016/j.trgeo.2024.101306)
 
 ---
 
@@ -200,6 +206,12 @@
 
 ---
 
+### On-site characterization of compacted iron ore tailings-Portland cement blends for dry stacking systems
+**Autores:** João Paulo de Sousa Silva, Hélder Mansur Chaves, Hugo Carlos Scheuermann Filho, Nilo César Consoli | **Ano:** 2024
+[see in the publisher](https://doi.org/10.23967/isc.2024.034)
+
+---
+
 ### Mechanical and microstructural properties of iron mining tailings stabilized with alkali-activated binder produced from agro-industrial wastes
 **Autores:** William Mateus Kubiaki Levandoski, Suéllen Tonatto Ferrazzo, Giovani Jordi Bruschi, Nilo César Consoli, Eduardo Pavan Korf | **Ano:** 2023
 [see in the publisher](https://doi.org/10.1038/s41598-023-42999-x)
@@ -207,7 +219,7 @@
 ---
 
 ### Critical state analysis of two compacted filtered iron ore tailings with different gradings and mineralogy at different stages of treatment
-**Autores:** Nilo César Consoli, João Paulo de Sousa Silva, Alexia Cindy Wagner, João Vítor de Azambuja Carvalho, Béatrice Anne Baudet, Matthew Richard Coop, Hugo Carlos Scheuermann Filho, Inácio Diniz Carvalho, Gustavo Marçal de Sousa, Pedro Pazzoto Cacciari | **Ano:** 2023
+**Autores:** Nilo César Consoli, João Paulo de Sousa Silva, Alexia Cindy Wagner, João Vítor de Azambuja Carvalho, Beatrice Anne Baudet, Matthew Richard Coop, Hugo Carlos Scheuermann Filho, Inácio Diniz Carvalho, Gustavo Marçal de Sousa, Pedro Pazzoto Cacciari | **Ano:** 2023
 [see in the publisher](https://doi.org/10.1007/s11440-023-01963-9)
 
 ---
@@ -299,12 +311,6 @@
 ### Influence of grading and fabric arising from the initial compaction on the geomechanical characterisation of compacted copper tailings
 **Autores:** Rodrigo Zorzal Velten, Nilo César Consoli, Hugo Carlos Scheuermann Filho, Alexia Cindy Wagner, ‪Fernando Schnaid, João Paulo Rodrigues da Costa | **Ano:** 2022
 [see in the publisher](https://doi.org/10.1680/jgeot.22.00087)
-
----
-
-### Potential Use of Iron Ore Tailings for Binder Production: A Life Cycle Assessment
-**Autores:** Rodrigo Beck Saldanha, Andres Lotero, Mariana Tonini de Araújo, Hugo Carlos Scheuermann Filho, Cindy Johanna Moncaleano, João Paulo de Sousa Silva, Nilo César Consoli | **Ano:** 2022
-[see in the publisher](https://doi.org/10.2139/ssrn.4221827)
 
 ---
 
