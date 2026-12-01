@@ -1,6 +1,18 @@
 # 🔓 Open Access Papers (Tailings)
 
-*Lista atualizada automaticamente em: 01/11/2026*
+*Lista atualizada automaticamente em: 01/12/2026*
+
+### Solidification/stabilization of metallurgical tailings from the zinc process: environmental, microstructural, and mechanical aspects
+**Autores:** Fernando Fante, Andres Lotero, Hugo Carlos Scheuermann Filho, Giovani Jordi Bruschi, Maiki Mafessoli, Maria Alice Piovesan, Paulo Henrique Nogueira Metzker, Eduardo Pavan Korf, Nilo César Consoli | **Ano:** 2026
+[📄 Acessar Artigo Completo](https://link.springer.com/content/pdf/10.1007/s11356-026-37393-9.pdf)
+
+---
+
+### Multiaxial Behavior of Cemented Iron Ore Tailings: Influence of Curing Time and Cementation
+**Autores:** Débora Thaís Mesavilla, Lucas Festugato, João Paulo Sousa da Silva, Francisco Dalla Rosa, Nilo César Consoli | **Ano:** 2026
+[📄 Acessar Artigo Completo](https://link.springer.com/content/pdf/10.1007/s40891-026-00710-w.pdf)
+
+---
 
 ### Characterization of the cemented matrix formed by alkali-activated ground granulated blast furnace slag in stabilized filtered gold tailings
 **Autores:** Victor Ferreira Núñez, Andres Lotero, Cindy Johanna Moncaleano, Nilo César Consoli | **Ano:** 2026
@@ -14,20 +26,38 @@
 
 ---
 
+### REJEITOS DE MINÉRIO DE FERRO ARTIFICIALMENTE CIMENTADOS PARA DISPOSIÇÃO POR EMPILHAMENTO: AVANÇOS RECENTES DO GRUPO DE PESQUISA UFRGS-VALE
+**Autores:** Hugo Carlos Scheuermann Filho, Alexia Cindy Wagner, Nilo César Consoli, João Paulo de Sousa Silva, João Vítor de Azambuja Carvalho | **Ano:** 2026
+[📄 Acessar Artigo Completo](https://editora.editoraomnisscientia.com.br/artigoPDF/24218118050.pdf)
+
+---
+
+### Fractal grading of tailings and its influence on particle breakage
+**Autores:** Alexia Cindy Wagner, João Vítor de Azambuja Carvalho, Matthew Richard Coop, João Paulo Sousa da Silva, Nilo César Consoli | **Ano:** 2026
+[📄 Acessar Artigo Completo](https://discovery.ucl.ac.uk/id/eprint/10233458/1/Wagner%20et%20al%20%28Canadian%29.%20Fractal%20of%20IOTs.pdf)
+
+---
+
+### COMPORTAMENTO DE REJEITO DE MINÉRIO DE FERRO FILTRADO E COMPACTADO: AVANÇOS RECENTES DO GRUPO DE PESQUISA UFRGS-VALE
+**Autores:** Alexia Cindy Wagner, João Vítor de Azambuja Carvalho, Hugo Carlos Scheuermann Filho, João Paulo de Sousa Silva, Nilo César Consoli | **Ano:** 2026
+[📄 Acessar Artigo Completo](https://editora.editoraomnisscientia.com.br/artigoPDF/24213117986.pdf)
+
+---
+
 ### Critical state line of copper tailings under different loading types: mineralogy effect
 **Autores:** Rodrigo Zorzal Velten, Matthew Richard Coop, Maiki Mafessoli, João Paulo Rodrigues da Costa, Carlos Alex Alves Lima, João Vítor de Azambuja Carvalho, Nilo César Consoli | **Ano:** 2026
 [📄 Acessar Artigo Completo](https://www.emerald.com/jgeot/article-pdf/doi/10.1680/jgeot.25.00812/11862913/jgeot.25.00812en.pdf)
 
 ---
 
-### Solidification/stabilization of metallurgical tailings from the zinc process: environmental, microstructural, and mechanical aspects
-**Autores:** Fernando Fante, Andres Lotero, Hugo Carlos Scheuermann Filho, Giovani Jordi Bruschi, Maiki Mafessoli, Maria Alice Piovesan, Paulo Henrique Nogueira Metzker, Eduardo Pavan Korf, Nilo César Consoli | **Ano:** 2026
-[📄 Acessar Artigo Completo](https://link.springer.com/content/pdf/10.1007/s11356-026-37393-9.pdf)
+### APLICAÇÃO E CALIBRAÇÃO DE PARÂMETROS DINÂMICOS DO MODELO UBC3D-PLM EM BARRAGEM DE REJEITO DE FOSFATO
+**Autores:** Naiala Fidelis Gomes, Felipe Vianna Amaral de Souza Cruz, Ana Cristina Castro Fontenla Sieira, João Vítor de Azambuja Carvalho, Thiago Moura de Queiroz Oliveira | **Ano:** 2026
+[📄 Acessar Artigo Completo](https://editora.editoraomnisscientia.com.br/artigoPDF/24213117958.pdf)
 
 ---
 
 ### Mechanical behavior of zinc ore tailings over a broad range of confining stresses
-**Autores:** Luciana Prado Leite Praça, Bruna Zakharia Hoch, Hugo Carlos Scheuermann Filho, Fernando Schnaid, Lucas Festugato | **Ano:** 2026
+**Autores:** Luciana Prado Leite Praça, Bruna Zakharia Hoch, Hugo Carlos Scheuermann Filho, ‪Fernando Schnaid, Lucas Festugato | **Ano:** 2026
 [📄 Acessar Artigo Completo](https://simples.serdigital.com.br/clientes/soils/arquivos/708.pdf)
 
 ---
@@ -38,21 +68,27 @@
 
 ---
 
-### Mechanical and Microstructural Behavior of Mine Gold Tailings Stabilized with Non-Conventional Binders
-**Autores:** Bruna Zakharia Hoch, Mariana Tonini de Araújo, Lucas Festugato, Nilo César Consoli, Krishna R. Reddy | **Ano:** 2025
-[📄 Acessar Artigo Completo](https://www.mdpi.com/2075-163X/15/9/995/pdf?version=1758273557)
-
----
-
 ### Performance and Microstructural Evolution of One-Part Alkali-Activated Cement in Tailings Stabilization
 **Autores:** Nilo César Consoli, Fernanda Maria Jaskulski, Taciane Pedrotti Fracaro, Giovani Jordi Bruschi, Suéllen Tonatto Ferrazzo, Mariana Tonini de Araújo, Andres Lotero, João Paulo de Sousa Silva | **Ano:** 2025
 [📄 Acessar Artigo Completo](https://www.mdpi.com/2075-163X/15/7/745/pdf?version=1752674446)
 
 ---
 
+### Mechanical and Microstructural Behavior of Mine Gold Tailings Stabilized with Non-Conventional Binders
+**Autores:** Bruna Zakharia Hoch, Mariana Tonini de Araújo, Lucas Festugato, Nilo César Consoli, Krishna R. Reddy | **Ano:** 2025
+[📄 Acessar Artigo Completo](https://www.mdpi.com/2075-163X/15/9/995/pdf?version=1758273557)
+
+---
+
 ### Mechanical Behaviour of Cemented Copper Tailings Under Isotropic Compression and Drained Triaxial Shearing for Filtered Stacking
 **Autores:** Nilo César Consoli, Carlos Alberto Simões Pires Wayhs, Hugo Carlos Scheuermann Filho, João Vítor de Azambuja Carvalho, Alexia Cindy Wagner, João Paulo de Sousa Silva, Matthew Richard Coop | **Ano:** 2025
 [📄 Acessar Artigo Completo](https://discovery.ucl.ac.uk/id/eprint/10213893/1/Cemented%20copper%20tailings%20%28re-revised%29.pdf)
+
+---
+
+### Assessment of strength and stiffness properties of compacted filtered iron ore tailings-Portland cement blends field stack
+**Autores:** Nilo César Consoli, Aghileh Khajeh, João Paulo de Sousa Silva, Hélder Mansur Chaves, Juan Pablo Ocampo Patiño, Jorge Hernán Flórez Gálvez | **Ano:** 2025
+[📄 Acessar Artigo Completo](https://revistas.ucsc.cl/index.php/oyp/article/download/3234/2085)
 
 ---
 
@@ -92,21 +128,45 @@
 
 ---
 
-### The effect of key parameters on the mechanical response of artificially cemented iron ore tailings for dry stacking purposes
-**Autores:** Nilo César Consoli, Bruno Guimarães Delgado, João Paulo de Sousa Silva, Hugo Carlos Scheuermann Filho | **Ano:** 2024
-[📄 Acessar Artigo Completo](https://doi.org/10.1051/e3sconf/202454411015)
-
----
-
 ### On the behavior of compacted filtered iron ore tailings submitted to high pressures
 **Autores:** João Paulo de Sousa Silva, João Vítor de Azambuja Carvalho, Alexia Cindy Wagner, Nilo César Consoli | **Ano:** 2024
 [📄 Acessar Artigo Completo](https://www.e3s-conferences.org/articles/e3sconf/pdf/2024/74/e3sconf_is-porto2024_13004.pdf)
 
 ---
 
+### On-site characterization of compacted iron ore tailings-Portland cement blends for dry stacking systems
+**Autores:** João Paulo de Sousa Silva, Hélder Mansur Chaves, Hugo Carlos Scheuermann Filho, Nilo César Consoli | **Ano:** 2024
+[📄 Acessar Artigo Completo](https://www.scipedia.com/wd/images/a/ae/Draft_Sanchez_Pinedo_95937259934.pdf)
+
+---
+
+### Shear response of iron ore tailings under monotonic loadings
+**Autores:** Guilherme Schmitt Medina, Helena Portela Farenzena, Bráulio de Araújo Rodrigues, João Paulo de Sousa Silva, Lucas Festugato, Nilo César Consoli | **Ano:** 2024
+[📄 Acessar Artigo Completo](https://www.e3s-conferences.org/10.1051/e3sconf/202454414013/pdf)
+
+---
+
+### The effect of key parameters on the mechanical response of artificially cemented iron ore tailings for dry stacking purposes
+**Autores:** Nilo César Consoli, Bruno Guimarães Delgado, João Paulo de Sousa Silva, Hugo Carlos Scheuermann Filho | **Ano:** 2024
+[📄 Acessar Artigo Completo](https://www.e3s-conferences.org/10.1051/e3sconf/202454411015/pdf)
+
+---
+
+### Estudo do Comportamento Geomecânico de um Rejeito de Mineração de Ouro a Luz do Estado Crítico
+**Autores:** Davidson Miguel Avelar de Oliveira, Mariana Tonini de Araújo, Nilo César Consoli | **Ano:** 2024
+[📄 Acessar Artigo Completo](https://editora.editoraomnisscientia.com.br/artigoPDF/24222113761.pdf)
+
+---
+
 ### Desafios na Descaracterização de Barragens: variabilidade de rejeitos
 **Autores:** João Vítor de Azambuja Carvalho, Alexia Cindy Wagner, Hugo Carlos Scheuermann Filho, Thatyane Martins Gonçalves, Nilo César Consoli | **Ano:** 2024
 [📄 Acessar Artigo Completo](https://editora.editoraomnisscientia.com.br/artigoPDF/24221113743.pdf)
+
+---
+
+### Caracterização física, química e mineralógica de rejeitos de minério de ferro
+**Autores:** Camila da Silva Martinatto, Guilherme Schmitt Medina, Helena Portela Farenzena, Maria Mariana de Sousa Rocha, Nilo César Consoli | **Ano:** 2024
+[📄 Acessar Artigo Completo](https://editora.editoraomnisscientia.com.br/artigoPDF/24202124165.pdf)
 
 ---
 
@@ -129,14 +189,8 @@
 ---
 
 ### On the Behavior of Bauxite Tailings under a Wide Range of Stresses
-**Autores:** Rosanne Rodrigues Santos Maciel Gonçalves, Matheus de Rezende Dutra, Bruna Zakharia Hoch, Hugo Carlos Scheuermann Filho, ‪Fernando Schnaid, Lucas Festugato | **Ano:** 2024
+**Autores:** Rosanne Rodrigues Santos Maciel Gonçalves, Lucas Festugato, Matheus de Rezende Dutra, Bruna Zakharia Hoch, Hugo Carlos Scheuermann Filho, Fernando Schnaid | **Ano:** 2024
 [📄 Acessar Artigo Completo](https://www.mdpi.com/2673-6489/4/3/35/pdf?version=1725097140)
-
----
-
-### On-site characterization of compacted iron ore tailings-Portland cement blends for dry stacking systems
-**Autores:** João Paulo de Sousa Silva, Hélder Mansur Chaves, Hugo Carlos Scheuermann Filho, Nilo César Consoli | **Ano:** 2024
-[📄 Acessar Artigo Completo](https://www.scipedia.com/wd/images/a/ae/Draft_Sanchez_Pinedo_95937259934.pdf)
 
 ---
 
@@ -158,6 +212,12 @@
 
 ---
 
+### On the mechanics of filtered compacted consolidated and overconsolidated iron ore tailings at high pressures
+**Autores:** João Paulo de Sousa Silva, João Vítor de Azambuja Carvalho, Alexia Cindy Wagner, Pedro Pazzoto Cacciari, Nilo César Consoli | **Ano:** 2023
+[📄 Acessar Artigo Completo](https://cdnsciencepub.com/doi/pdf/10.1139/cgj-2023-0056)
+
+---
+
 ### Mechanical and Microstructural Response of Iron Ore Tailings under Low and High Pressures Considering a Wide Range of Molding Characteristics
 **Autores:** Giovani Jordi Bruschi, Carolina Pereira dos Santos, Hugo Carlos Scheuermann Filho, Camila da Silva Martinatto, Luana Rutz Schulz, João Paulo de Sousa Silva, Nilo César Consoli | **Ano:** 2023
 [📄 Acessar Artigo Completo](https://www.mdpi.com/2673-6489/3/4/39/pdf?version=1700311640)
@@ -170,21 +230,9 @@
 
 ---
 
-### On the mechanics of filtered compacted consolidated and overconsolidated iron ore tailings at high pressures
-**Autores:** João Paulo de Sousa Silva, João Vítor de Azambuja Carvalho, Alexia Cindy Wagner, Pedro Pazzoto Cacciari, Nilo César Consoli | **Ano:** 2023
-[📄 Acessar Artigo Completo](https://cdnsciencepub.com/doi/pdf/10.1139/cgj-2023-0056)
-
----
-
 ### Avaliação do comportamento de rejeitos de mineração através de modelagem numérica de ensaios Simple Shear
 **Autores:** Helena Portela Farenzena, João Vítor de Azambuja Carvalho, Guilherme Schmitt Medina, Cesar Alberto Ruver | **Ano:** 2023
 [📄 Acessar Artigo Completo](https://impactum-journals.uc.pt/geotecnia/article/download/10968/9408)
-
----
-
-### On the Behavior of Bauxite Tailings under High Stresses
-**Autores:** Rosanne Rodrigues Santos Maciel Gonçalves, Lucas Festugato, Matheus de Rezende Dutra, Bruna Zakharia Hoch, Hugo Carlos Scheuermann Filho, ‪Fernando Schnaid | **Ano:** 2023
-[📄 Acessar Artigo Completo](https://www.researchsquare.com/article/rs-2861070/latest.pdf)
 
 ---
 
@@ -194,15 +242,15 @@
 
 ---
 
-### Potential use of iron ore tailings for binder production: A life cycle assessment
-**Autores:** Rodrigo Beck Saldanha, Andres Lotero, Mariana Tonini de Araújo, Hugo Carlos Scheuermann Filho, Cindy Johanna Moncaleano, João Paulo de Sousa Silva, Nilo César Consoli | **Ano:** 2022
-[📄 Acessar Artigo Completo](https://doi.org/10.2139/ssrn.4221827)
-
----
-
 ### Mechanical behavior of iron ore tailings under standard compression and extension triaxial stress paths
 **Autores:** Alexia Cindy Wagner, João Paulo de Sousa Silva, João Vítor de Azambuja Carvalho, Ana Luisa Cezar Rissoli, Pedro Pazzoto Cacciari, Hélder Mansur Chaves, Hugo Carlos Scheuermann Filho, Nilo César Consoli | **Ano:** 2022
 [📄 Acessar Artigo Completo](https://www.sciencedirect.com/science/article/pii/S1674775522002396/pdf)
+
+---
+
+### Potential use of iron ore tailings for binder production: A life cycle assessment
+**Autores:** Rodrigo Beck Saldanha, Andres Lotero, Mariana Tonini de Araújo, Hugo Carlos Scheuermann Filho, Cindy Johanna Moncaleano, João Paulo de Sousa Silva, Nilo César Consoli | **Ano:** 2022
+[📄 Acessar Artigo Completo](https://doi.org/10.2139/ssrn.4221827)
 
 ---
 
